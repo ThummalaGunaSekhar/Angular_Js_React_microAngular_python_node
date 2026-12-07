@@ -1,9 +1,0 @@
-
-
-
-Action	              Command	                            Environment Used
-
-Local Dev Server	  ng serve	                            Uses development by default
-Serve Specific Env	  ng serve --configuration=staging	    Uses staging
-Production Build	  ng build	                            Uses production (environment.ts) by default
-Custom Build	      ng build --configuration=staging     	Uses staging
